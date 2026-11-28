@@ -17,6 +17,7 @@ Pernyataan Hak Cipta:  Cipta © 2026 oleh Salsa Romadhona Umanari Cafe. Seluruh 
 Merek (Trademark):
 Nama Brand: Website Company Profile 
 Logo & Elemen Visual: Umanari Cafe menggunakan logo berupa gambar/foto sebagai elemen visual identitas brand. Logo tersebut digunakan sebagai identitas cafe agar mudah dikenali oleh pengunjung. Tampilan website menggunakan perpaduan warna sage green, krem, dan putih yang memberikan kesan minimalis, nyaman, dan sederhana.
+
 <img src ="umanaribernari.jpg">
 Fungsi Perlindungan: Merek dan logo Umanari Cafe berfungsi sebagai identitas pembeda agar cafe mudah dikenali dan tidak disalahgunakan atau digunakan oleh pihak lain tanpa izin. Pendaftaran merek diperlukan untuk memperoleh perlindungan sesuai ketentuan yang berlaku.
 
