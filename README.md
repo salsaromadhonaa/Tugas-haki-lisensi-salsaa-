@@ -16,7 +16,7 @@ Desain antarmuka (UI/UX Design) yang mencakup tata letak halaman, pemilihan warn
 Konten tulisan yang dibuat untuk website, seperti deskripsi cafe, informasi menu, dan informasi lainnya.
 Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Salsa Romadhona 
 Pernyataan Hak Cipta:  Cipta © 2026 oleh Salsa Romadhona Umanari Cafe. Seluruh hak dilindungi undang-undang
-<p>Merek (Trademark):</p>
+<h5>Merek (Trademark):</h5>
 <p><strong>Nama Brand: Website Company Profile </strong></p>
 <strong>Logo & Elemen Visual: Logo Umanari Cafe menggunakan perpaduan warna sage green, krem, dan putih yang memberikan kesan minimalis, tenang, alami, dan modern. Perpaduan warna tersebut digunakan untuk memperkuat identitas serta ciri khas Umanari Cafe.</strong>
 
